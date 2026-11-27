@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Safa 👋
 
-<!--
-**safa-SAFSAFI/safa-SAFSAFI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer and AI/ML engineer from Algiers. I build full-stack, mobile and machine learning products end to end, from talking with the people who'll use them to deploying on site.
 
-Here are some ideas to get you started:
+- 🎓 State Engineering degree and Master's in Computer Systems and Software, **ESI Algiers** (2026, highest honours)
+- 🏥 Built a patient-records system that is **in production at Batna University Hospital** (C#, .NET, SQL Server)
+- 🔬 Deep learning research on cyberattack detection for smart microgrids, **presented at IEEE IECON 2026**
+- 🛠️ Currently building **ResumeIQ**, an AI resume and job matching platform (Next.js, FastAPI, Hugging Face Transformers)
+- 🌍 Open to relocating, English C1 · French B2 · Arabic native
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Tech I use
+
+**Languages:** TypeScript · JavaScript · Python · Kotlin · Java · SQL · C#
+**Back end:** NestJS · Django · FastAPI · .NET
+**Front end & mobile:** React · Next.js · Jetpack Compose
+**Data & ML:** PostgreSQL · SQL Server · Elasticsearch · PyTorch · Hugging Face
+**DevOps:** Git · GitHub Actions · Jenkins · SonarQube
+
+### Find me
+
+[Portfolio](https://safa-safsafi.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/safa-safsafi-1736b4273/) ·
